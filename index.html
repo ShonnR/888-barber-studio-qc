@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>888 Barber Studio & Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">888</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#services">Services & Cafe</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#book" class="btn-nav">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="badge">BARBER STUDIO & CAFE</span>
+      <h1>888 BARBER STUDIO & CAFE</h1>
+      <p class="tagline">"Life isn't perfect but your haircut can be 💈"</p>
+      <a href="#book" class="btn-primary">Book a Chair</a>
+    </div>
+  </section>
+
+  <!-- Services & Cafe Menu Section -->
+  <section id="services" class="section">
+    <h2>Services & Cafe Menu</h2>
+    <p class="section-sub">Sharp fades and fresh brews under one roof.</p>
+
+    <div class="grid-container">
+      <!-- Barber Card -->
+      <div class="card">
+        <h3>✂️ Studio Cuts</h3>
+        <ul class="menu-list">
+          <li><span>Signature Cut & Rinse</span> <strong>₱250</strong></li>
+          <li><span>Skin Fade / Taper</span> <strong>₱300</strong></li>
+          <li><span>Beard Trim & Lineup</span> <strong>₱150</strong></li>
+          <li><span>888 Full Package (Cut + Beard + Hot Towel)</span> <strong>₱400</strong></li>
+        </ul>
+      </div>
+
+      <!-- Cafe Card -->
+      <div class="card">
+        <h3>☕ Cafe Bar</h3>
+        <ul class="menu-list">
+          <li><span>888 Iced Spanish Latte</span> <strong>₱130</strong></li>
+          <li><span>Iced Americano</span> <strong>₱100</strong></li>
+          <li><span>Caramel Macchiato</span> <strong>₱140</strong></li>
+          <li><span>Matcha Latte</span> <strong>₱145</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section dark-alt">
+    <h2>The 888 Vibe</h2>
+    <p class="about-text">
+      More than just a barbershop—888 Barber Studio & Cafe blends modern street culture, precision grooming, and specialty coffee. Grab an iced latte while you wait, or get fresh before your next big move.
+    </p>
+  </section>
+
+  <!-- Booking Form Section (Input Type Information) -->
+  <section id="book" class="section">
+    <h2>Book Your Appointment</h2>
+    <p class="section-sub">Fill out your details below to reserve your slot.</p>
+
+    <form class="booking-form" action="#" method="POST">
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="e.g. Juan Dela Cruz" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Contact Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 0917 123 4567" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address (Optional)</label>
+          <input type="email" id="email" name="email" placeholder="juan@example.com">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="time" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Select Service(s)</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="service" value="haircut"> Haircut / Fade</label>
+          <label><input type="checkbox" name="service" value="beard"> Beard Trim</label>
+          <label><input type="checkbox" name="service" value="coffee"> Add Cafe Drink</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="notes">Notes / Preferred Barber</label>
+        <input type="text" id="notes" name="notes" placeholder="e.g. Low fade, iced latte upon arrival">
+      </div>
+
+      <button type="submit" class="btn-submit">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>888 Barber Studio & Cafe</strong></p>
+    <p>Message us on Facebook: 888 Barber Studio & Cafe</p>
+    <p class="copyright">© 2026 888 Barber Studio & Cafe. Sample Demo Website.</p>
+  </footer>
+
+</body>
+</html>
